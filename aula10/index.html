@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <style>
+
+      /* marcador da lista a) a bold */
+      ol li::marker {
+        font-weight: bold;
+      }
+
+
       header {
         display: flex;
         font-size: small;
@@ -135,6 +142,19 @@
           grid-template-columns: 1fr;
         }
       }
+
+      #link4 {
+        color: #1a5fb4;
+        text-decoration: none;
+        padding: 2px 4px;
+        border-radius: 4px;
+        transition: box-shadow 0.3s;
+      }
+
+      #link4:hover {
+        cursor: pointer;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+      }
     </style>
 
     <title>Introdução à Toxicologia Ambiental</title>
@@ -155,77 +175,52 @@
         <h2>1. O que aprendi nesta aula?</h2>
 
         <p>
-          Com o passar dos anos verificou-se o aumento da esperança média de
-          vida a nível global e o investimento em saúde, sendo previsto que
-          ambas estas variáveis continuem a aumentar. Algo que também sofreu
-          drásticos aumentos foi a produção de poluentes químicos, tornando os
-          efeitos destes na saúde mais evidentes.
+          Esta aula discute as repercussões da introdução de fármacos e demais contaminantes nas comunidades microbiológicas.
         </p>
 
         <p>
-          Assim, surge a Toxicologia Ambiental, definida como o estudo dos
-          efeitos adversos de xenobióticos ambientais na saúde humana,
-          focando-se na interação entre exposição ambiental e efeito na saúde.
-          Esta área faz a avaliação retrospetiva do perigo considerando os
-          contaminantes que já se encontram no ambiente. Por outro lado, a
-          Ecotoxicologia define-se como o estudo dos efeitos adversos dos
-          químicos nos ecossistemas e nos seus constituintes, sendo feita a
-          avaliação prospetiva para prever os efeitos de contaminantes.
+          Os poluentes ambientais representam qualquer substância que, pela sua quantidade ou natureza, tem efeitos negativos no ambiente, este pode ser químico <b>(por exemplo: metais, pesticidas e herbicidas)</b>, físico <b>(por exemplo: luz artificial, radiação e ruído)</b>, biológico <b>(por exemplo: microrganismos patogénicos e espécies invasoras)</b> ou gasoso <b>(por exemplo: monóxido de carbono, dióxido de enxofre e óxidos de azoto)</b>. Estes poluentes podem encaixar-se em diversas categorias tais como <b><u>primários</u></b>, <b><u>secundários</u></b>, <b><u>biodegradável</u></b> e <b><u>não biodegradável</u></b>.
         </p>
 
         <p>
-          Atualmente, tenta-se abordar uma perspetiva que considere o conceito
-          One Health (“Uma só saúde”), que em suma define que há uma relação
-          recíproca entre a saúde humana e a dos ecossistemas, logo a forma como
-          as nossas ações influenciam a saúde de todos. Como exemplo temos a
-          desflorestação (uma ação humana no ecossistema) que pode levar a
-          zoonoses, pela destruição de habitat dos animais que leva a uma maior
-          proximidade entre humanos e animais, que com a globalização se podem
-          espalhar, e pode levar também a uma erosão excessiva dos solos que
-          pode levar a intoxicações humanas ou nos animais por metais pesados
-          que se encontrem naquela região aquando das chuvas por lixiviação dos
-          solos.
+          Os fármacos têm riscos específicos, pois o seu objetivo é provocar efeitos biológicos ou fisiológicos. Como diferentes seres vivos partilham semelhanças fisiológicas, afetam organismos não alvo. 
         </p>
 
         <p>
-          Os comportamentos humanos também podem introduzir contaminantes
-          metálicos, como o mercúrio, no ambiente, devido à atividade mineira de
-          ouro, indústria que leva à exposição ambiental de mercúrio. A produção
-          de gado em massa, outra atividade humana com grande impacto no
-          ambiente, leva a excesso de gases de efeito estufa, o que agrava a
-          poluição do ar, piorando a saúde de quem habita nesses países. Estes
-          gases também estão associados a alterações climáticas, que afetam o
-          ecossistema e a saúde humana, tanto diretamente como pela exposição a
-          agentes, como por exemplo, o descongelamento da permafrost.
+          Estes são libertados para o ambiente através da excreção, seja através da urina ou fezes, juntamente com medicamentos não utilizados e efluentes industriais e hospitalares.As Estações de Tratamento de Águas Residuais (ETAR) são ineficazes na remoção com eficiência de remediação inferior a 10% para vários compostos, sendo exemplos a carbamazepina, diclofenac, propranolol.
         </p>
 
         <p>
-          Quando se abordam contaminantes ambientais deve ser considerada a
-          bioconcentração, avaliada através do fator de bioconcentração (BCF); a
-          bioamplificação, definida como a acumulação de um contaminante ao
-          longo da cadeia trófica; e a bioacumulação, que representa a
-          acumulação de um contaminante ao longo da vida de um ser vivo e por
-          sua vez reflete o balanço entre a exposição a um contaminante e a
-          ADME.
+          As comunidades microbianas são constituídas por conjuntos de microrganismos, tais como bactérias, fungos e outras formas de vida microscópicas, que coexistem e interagem em diferentes ambientes, sendo a ecologia das comunidades o estudo das interações entre os organismos que habitam um espaço e a forma como influenciam esse ambiente.
         </p>
 
         <p>
-          A toxicidade pode ser específica de cada espécie, o que dificulta a
-          previsão de efeitos que um fármaco terá no ambiente, uma vez que algo
-          pode ser tóxico numa espécie e não apresentar efeitos noutra. Esta
-          pode apresentar-se como aguda, de curta duração e associada a
-          acidentes, ou crónica, exposição de longa duração, estando dependente
-          de dose, via de exposição, frequência e duração para que o risco para
-          a saúde possa ser avaliado. Pode ocorrer um contaminante apresentar
-          uma toxicidade aguda elevada, mas isso não significa, necessariamente,
-          ter toxicidade crónica elevada.
+        Pode-se dividir a diversidade de uma comunidade em:
+        <ul>
+          <li><b>Diversidade alfa</b>, que é a riqueza específica, abundância relativa, índices de Simpson, Berger-Parker e Shannon;</li>
+          <li><b>Diversidade beta</b>, que mede a semelhança entre comunidades, medida com o índice de <u>Sørensen.</u></li>
+        </ul>
         </p>
 
         <p>
-          Para finalizar, foi abordado o conceito de exposoma, definido como a
-          soma de todas as exposições ambientais a que um indivíduo está
-          sujeito, bem como a sua influência em determinadas doenças como cancro
-          e Alzheimer, por estar associado à maneira como o genoma é expresso.
+          Os efeitos na diversidade pode ser: diversidade alfa diminui, onde algumas espécies são afetadas negativamente e outras positivamente; efeito filtro elimina taxa sensíveis e favorece as espécies tolerantes ou generalistas. A diversidade alfa diminui e a beta aumenta. Esta perda de diversidade pode afetar funções vitais sendo exemplos a fixação de azoto, a decomposição da matéria orgânica e o ciclo do carbono, podendo haver alguns microrganismos que têm potencial de biorremediação, onde alguns organismos se adaptam.
+        </p>
+
+        <p>
+          Os antibióticos exercem pressão seletiva para a prevalência de resistências, sendo importantes na seleção de linhagens que as possuem. A transferência horizontal de genes através de plasmídeos, transposões ou  integrões propaga a resistência entre espécies.
+        </p>
+
+        <p>
+          Há diversas ferramentas que permitem analisar o genoma de microrganismos como metagenómica que é o <b><u>estudo do genoma coletivo de microrganismos de uma amostra ambiental</u></b>:
+          <ul>
+            <li><b>Metabarcoding</b>, é útil na identificação de espécies numa população mista,</li>
+            <li><b>Metatranscriptómica</b>, esta é semelhante à metagenómica mas tem como alvo o RNA e sequenciação de genoma completo.</li>
+          </ul>
+        </p>
+
+        <p>
+          Foi abordado também o papel das bactérias no ciclo do mercúrio e os genes de resistência para o mercúrio, onde este elemento exerce pressão seletiva, inibindo o crescimento e a atividade de bactérias sensíveis, favorecendo as que têm o operão mer. 
+          Tal como ocorre com os antibióticos, o mercúrio pode alterar a composição e a diversidade das comunidades bacterianas, alterando também as interações entre microrganismos e os processos metabólicos que asseguram o bom funcionamento dos ecossistemas.
         </p>
       </section>
 
@@ -233,31 +228,19 @@
         <h3>2. Qual é a minha opinião sobre este assunto?</h3>
 
         <p>
-          O conceito One Health deve ser aplicado sempre que possível, uma vez
-          que as substâncias ativas podem ter efeitos inesperados que levam a
-          situações perigosas tanto para os animais como para os humanos. Um
-          exemplo é o diclofenac, conhecido pela sua ação como anti-inflamatório
-          não esteroide que auxilia no alívio da dor, mas que noutras espécies,
-          como os abutres, tem efeitos potencialmente fatais, como toxicidade
-          renal e gota visceral.
+          A resistência aos antibióticos, é o problema transversal aos organismos, a meu ver, com maior importância, isto porque afeta tanto a saúde humana, como a dos animais, como a de microrganismos essenciais aos ecossistemas, o que reforça novamente a importância do conceito One Health. 
         </p>
 
         <p>
-          Noutra perspetiva, a aplicação deste conceito deve ser considerada
-          pelas entidades reguladoras, como a Agência Europeia do Medicamento
-          (EMA), na fase de pré-comercialização, avaliando se um medicamento
-          deve ou não ser comercializado tendo em conta os medicamentos já
-          existentes no mercado, a sua eficácia em comparação com estes e o seu
-          possível impacto no ambiente, de modo a evitar a comercialização de
-          fármacos cujo benefício não supere o impacto ambiental.
+          Os antibióticos prescritos, sejam estes de largo ou estreito espectro, quando excretados atingem o ambiente,uma vez que ETAR é significativamente ineficaz na remoção destes compostos ou nos seus metabolitos dos efluentes. Estes compostos que persistem na água vão ter um papel importante na seleção de bactérias resistentes, isto é, capazes de sobreviver perante a sua presença. Com o aumento de bactérias que apresentam resistências, há maior probabilidade de ocorrência de transferência horizontal de genes, entre as bactérias que contêm genes de resistência e bactérias que não os possuem.
         </p>
 
         <p>
-          Também na fase de pós-comercialização, deve ser rigorosamente avaliado
-          o impacto que os fármacos, os seus metabolitos ou produtos de excreção
-          têm no ecossistema, de modo a dotar as ETAR e outros sistemas de
-          tratamento de resíduos das condições necessárias para evitar danos
-          ambientais.
+          A introdução destes compostos no ambiente deve ser minimizada, de modo a salvaguardar a biodiversidade dos ecossistemas e evitar possíveis adaptações que tornem os antibióticos utilizados na clínica inutilizáveis devido à sua ineficácia. Esta minimização pode ocorrer tanto pela prescrição consciente e responsável de antibióticos, como pelo tratamento dos efluentes domésticos e hospitalares de modo a diminuir os fármacos e os seus metabolitos presentes nas águas residuais.
+        </p>
+
+        <p>
+          Em paralelo com a redução de compostos excretados nos ambientes aquáticos devem ser continuadas as avaliações de risco em diversas espécies, de modo a alargar o conhecimento dos efeitos de exposição a contaminantes em diversas espécies.
         </p>
       </section>
 
@@ -265,9 +248,7 @@
         <h4>3. Que questões ficaram em aberto?</h4>
 
         <p>
-          Há forma de controlar as indústrias mundiais de modo a evitar
-          possíveis intoxicações devido a descargas nos mares,rios ou baías; Ou
-          de reverter situações de poluição após a sua ocorrência?
+          O que se pode fazer de modo a reduzir a prevalência de antibióticos nos ambientes aquáticos de modo a não sobrecarregar a remoção por parte das ETAR?
         </p>
 
         <p>
@@ -281,17 +262,188 @@
           5. Algum aspeto não abordado que considero interessante? Porquê?
         </h5>
         <p>
-          Algo que não foi aprofundado foi o aumento das resistências aos
-          antibióticos também terem origem por erro humano sendo que podem
-          intensificar a pressão evolutiva. Por vezes, podem ser causadas por
-          profissionais de saúde, com a excessiva prescrição destes fármacos e
-          incorreto descarte de material orgânico derivado de doentes, mas
-          também podem ser causadas pelo utente com a má adesão à
-          antibioterapia, que leva a que não conclua o tratamento e apenas
-          cumpra o regime terapêutico enquanto houver presença de sintomas e que
-          posteriormente possa incorretamente fazer uso do antibiótico que ficou
-          na sua posse e os tome indevidamente aquando apresente sintomas que
-          podem não ter origem bacteriana.
+          Analisamos o artigo <a id="link4" href="https://doi.org/10.1016/j.aquatox.2022.106084" target="_blank"  rel="noopener noreferrer"><b><u>Effects of ofloxacin on the structure and function of freshwater microbial communities</u></b></a>, de Deng et al. (2022), de modo a melhorar o nosso espírito crítico e podermos também melhor entender os conceitos abordados em aula, foram nos dadas perguntas guia para que fizéssemos a análise da forma mais completa. 
+        </p>
+
+        <p>
+          <h7><b>1. Compreensão do Estudo</b></h7>
+
+            <ol type="a">
+
+              <li><b>Qual é a principal questão científica investigada pelos autores?</b>
+
+              <p>
+                A principal questão científica investigada pelos autores é a avaliação dos impactos e riscos ecológicos da ofloxacina sobre a estrutura, diversidade e função das comunidades microbianas de água doce (incluindo procariotas e eucariotas) mantidas em microcosmo.
+              </p>
+
+            </li>
+
+               <li><b>Porque foi escolhida a ofloxacina como poluente ambiental?</b>
+
+              <p>
+                A ofloxacina foi selecionada por ser uma fluoroquinolona de amplo espectro muito utilizada, que não é metabolizada na totalidade pelo organismo sendo excretada maioritariamente pela urina e descartada tanto em efluentes domésticos como hospitalares, além de resíduos industriais. Este antibiótico não é totalmente eliminado nas Estações de Tratamento de Águas Residuais (ETAR), atingindo águas superficiais, subterrâneas e sedimentos. Uma vez que, as cianobactérias dos ambientes aquáticos apresentam uma grande semelhança com as bactérias alvo destes antibióticos, são sensíveis a estes compostos.
+              </p>
+    
+            </li>
+
+               <li><b>Que organismos foram utilizados no estudo e qual foi o período de exposição?</b>
+
+              <p>
+                Foram utilizadas a cianobactéria <i>Microcystis aeruginosa</i> (estirpe FACHB-905) e a microalga eucariótica Chlorella vulgaris (estirpe FACHB-24), para avaliar a suscetibilidade ao antibiótico, com monitorização diária da densidade celular. De modo a avaliar a comunidade foi avaliado o microcosmo através da análise de uma amostra de água do rio Hangzhou, China, foram avaliados por 14 dias.
+              </p>
+    
+            </li>
+
+               <li><b>Que técnicas foram utilizadas para caracterizar as comunidades microbianas?</b>
+
+              <p>
+                Para caracterizar as comunidades microbianas foi realizada a extração de DNA microbiano e sequenciação das regiões V3-V4 do gene 16S rRNA (para procariotas) e V5-V7 do gene 18S rRNA (para eucariotas) na plataforma Illumina HiSeq2500.
+                Fez-se o agrupamento das sequências em Unidades Taxonómicas Operacionais com similaridade acima ou igual a 97% utilizando o programa Uparse e anotação taxonómica através da base de dados Silva com o algoritmo RDP Classifier.
+                Para se criar a diversidade alfa fez-se o cálculo dos índices de riqueza e diversidade (Sobs, Shannon e ACE) através do software Mothur, enquanto que a diversidade beta foi tendo em conta a Análise de Coordenadas Principais (PCoA) baseada em matrizes de distância de Bray-Curtis.
+              </p>
+    
+            </li>
+
+            </ol>
+        </p>
+
+        <p>
+          <h8><b>2. Análise e Interpretação dos Resultados</b></h8>
+
+          <ol type="a">
+
+            <li><b>Efeitos observados sobre os microrganismos e diferenças de sensibilidade</b>
+
+              <p>
+                Em monocultura foi observado que a ofloxacina provocou uma inibição do crescimento da cianobactéria Microcystis aeruginosa, apresentando valores de redução entre 72,7-82,21% dependendo da concentração utilizada, na densidade celular, não tendo causado inibição significativa no crescimento da <i>Chlorella vulgaris</i> em nenhuma das concentrações testadas.
+              </p>
+
+              <p>
+                Por outro lado no microcosmo a exposição a 0,1 mg/L de ofloxacina reduziu os teores de clorofila-a e clorofila-b com valores de 31,4% e 36,8% ao 4.º dia, respetivamente, e diminuiu a razão clorofila-a/clorofila-b. 
+              </p>
+
+              <p>
+                Como as fluoroquinolonas atuam através da inibição da síntese de ácidos nucleicos bacterianos, atuando nas enzimas DNA girase e a topoisomerase IV bacterianas, as cianobactérias são bastante sensíveis a esta classe de antibióticos uma vez que possuem estruturas celulares e alvos enzimáticos semelhantes aos das bactérias. O mesmo não se verifica nas microalgas pois por serem organismos eucarióticos, possuem enzimas que não constituem alvos primários das fluoroquinolonas, permitindo que estas apresentem limiares de tolerância superiores.
+              </p>
+
+            </li>
+
+             <li><b>Ausência de alteração na diversidade alfa vs alteração na estrutura da comunidade procariota</b>
+
+              <p>
+                A diversidade alfa sofreu uma queda temporária da riqueza procariótica ao 7.º dia, recuperando os valores ao 14.º dia, e o índice de Shannon não apresentou variações significativas no final do ensaio. Contudo, a diversidade beta mostrou uma alteração estatisticamente significativa na estrutura e composição da comunidade procariótica nos dias 7 e 14 ( p= 0,034).
+              </p>
+
+              <p>
+                Devido aos mecanismos de redundância funcional e substituição ecológica, o antibiótico leva a situações de stress dos géneros procarióticos sensíveis sofrendo este declínio, enquanto géneros produtores de substâncias poliméricas extracelulares que são protetoras contra estes compostos proliferam. Assim, o número global de espécies (diversidade alfa) mantém-se equivalente, mas a identidade dominante (diversidade beta) altera-se substancialmente.
+              </p>
+
+            </li>
+            
+               <li><b>A ausência de alterações na diversidade alfa significa ausência de efeitos ecológicos?</b>
+
+              <p>
+                A ausência de alterações na diversidade alfa não significa ausência de efeitos ecológicos, uma vez que, por exemplo, a inibição do género Azoarcus causada pela a exposição à ofloxacina reduziu a capacidade de fixação de azoto no ecossistema aquático, tendo se verificado também alterações no metabolismo do enxofre e do fósforo.
+              </p>
+
+              <p>
+                As análises de redes de co-ocorrência mostraram que à concentração de 0,1 mg/L de ofloxacina, se verificou uma redução da modularidade e do coeficiente médio de agrupamento na comunidade procariótica e diminuição da proporção de interações competitivas, que conferem à comunidade resiliência a perturbações externas, assim a simplificação da rede tornou a comunidade mais frágil e vulnerável.
+              </p>
+
+            </li>
+
+
+               <li><b>Análise da concentração experimental (0,1 mg/L = 100 μg/L) vs. concentrações ambientais</b>
+
+              <p>
+               A concentração experimental de 100 μg/L é superior ao intervalo ambiental detetado em ecossistemas de água doce, não refletindo uma exposição ambiental crónica típica para a maioria dos rios. 
+              </p>
+
+              <p>
+                Os autores escolheram esta concentração por ser o valor mínimo que desencadeou inibição significativa em <u>M. aeruginosa</u> nos ensaios monoculturais, sendo este o modelo de worst-case scenario ou de exposição em zonas de contaminação pontual crítica. 
+              </p>
+
+            </li>
+          </ol>
+        </p>
+
+
+        <p>
+          <h9><b>3. Consequências para o Funcionamento do Ecossistema</b></h9>
+
+          <ol type="a">
+
+               <li><b>Consequências das alterações funcionais para o ecossistema aquático</b>
+
+
+              <p>
+                As alterações funcionais para o ecossistema aquático, como alterações na fixação de azoto, fotossíntese e metabolismo microbiano afetam diretamente a estabilidade, a resiliência e o fluxo de matéria e energia no ecossistema aquático, uma vez que, a diminuição da sua fixação de azoto e a desregulação dos processos de conversão azotada afetam o aporte de nutrientes biodisponíveis para a vegetação e para outros microrganismos.
+              </p>
+
+              <p>
+                A redução dos teores de clorofila-a e clorofila-b, em conjunto com a diminuição da razão clorofila-a/clorofila-b, reduz a capacidade e eficiência fotossintética da comunidade, que leva a uma maior incapacidade na fixação de CO2 e a libertação de oxigénio dissolvido na água. 
+              </p>
+
+            </li>
+
+            <li><b>Distinção entre Potencial Funcional e Atividade Metabólica Efetiva</b>
+
+
+              <p>
+               O Potencial Funcional define-se como a <u>presença e abundância de genes ou grupos taxonómicos na comunidade com capacidade genética para desempenhar determinada função</u>. Enquanto a Atividade Metabólica Efetiva é definida como as <u>taxas reais de reação, expressão génica e fluxos metabólicos que estão a ocorrer num determinado momento</u>.
+              </p>
+
+
+            </li>
+          </ol>
+        </p>
+
+
+
+        <p>
+          <h10><b>Da Farmacologia à Ecotoxicologia</b></h10>
+
+          <ol type="a">
+
+              <li><b>Razão pela qual a ofloxacina afeta organismos não-alvo, nomeadamente cianobactérias</b>
+
+
+              <p>
+                A principal questão científica investigada pelos autores é a avaliação dos impactos e riscos ecológicos da ofloxacina sobre a estrutura, diversidade e função das comunidades microbianas de água doce (incluindo procariotas e eucariotas) mantidas em microcosmo.
+              </p>
+
+
+            </li>
+
+
+
+              <li><b>Qual é a principal questão científica investigada pelos autores?</b>
+
+
+              <p>
+                A principal questão científica investigada pelos autores é a avaliação dos impactos e riscos ecológicos da ofloxacina sobre a estrutura, diversidade e função das comunidades microbianas de água doce (incluindo procariotas e eucariotas) mantidas em microcosmo.
+              </p>
+
+
+            </li>
+
+
+
+              <li><b>Qual é a principal questão científica investigada pelos autores?</b>
+
+
+              <p>
+                A principal questão científica investigada pelos autores é a avaliação dos impactos e riscos ecológicos da ofloxacina sobre a estrutura, diversidade e função das comunidades microbianas de água doce (incluindo procariotas e eucariotas) mantidas em microcosmo.
+              </p>
+
+
+            </li>
+
+
+
+
+
+          </ol>
         </p>
       </section>
     </main>
