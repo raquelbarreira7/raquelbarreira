@@ -51,12 +51,14 @@ main > h2 {
 
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-auto-rows: 1fr;
     gap: 20px;
-    align-items: start;
+    align-items: stretch;
 }
 
 /* Cartões */
 .cartoes li {
+    display: flex;
     background-color: #f7d5a9;
     border: 1px solid #e2d9ce;
     border-radius: 12px;
@@ -64,6 +66,7 @@ main > h2 {
 
 .cartoes a {
     display: block;
+    flex: 1;
     padding: 18px;
     text-decoration: none;
     color: inherit;
@@ -139,6 +142,7 @@ footer p {
 
     .cartoes {
         grid-template-columns: 1fr;
+        grid-auto-rows: auto;
     }
 
     footer {
