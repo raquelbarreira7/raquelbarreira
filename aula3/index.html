@@ -1,11 +1,248 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+
+    <style>
+      header {
+        display: flex;
+        font-size: small;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+        background-color: burlywood;
+        color: white;
+      }
+
+      header h1 {
+        margin: 0;
+        color: #050505;
+      }
+
+      header nav ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0px;
+        margin: 0;
+        list-style: none;
+        text-decoration: none;
+      }
+
+      header nav a {
+        display: inline-block;
+        background-color: #722202;
+        padding: 8px 20px;
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+        border-radius: 999px;
+        transition: background-color 0.2s;
+      }
+
+      header nav a:hover {
+        background-color: #f7b462;
+        color: #111;
+      }
+
+      body {
+        margin: 0;
+        background-color: rgb(247 247 189);
+        font-family: sans-serif;
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        min-height: 100vh;
+      }
+
+      main {
+        padding: 10px 20px;
+      }
+
+      footer {
+        display: flex;
+        min-height: 80px;
+        background-color: peru;
+        position: relative;
+        justify-content: center;
+        text-align: center;
+        padding: 0 0 0;
+        margin-top: auto;
+        color: #111;
+        height: 70px;
+        width: auto;
+      }
+      .imagem {
+        position: absolute;
+        left: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        height: 70px;
+        width: auto;
+      }
+
+      footer p {
+        margin: 30px 0;
+        color: #111;
+        font-size: 14px;
+      }
+
+      #aprendi h2 {
+        font-size: 17px;
+        color: #722202;
+        margin-top: 18px;
+      }
+
+      #aprendi {
+        grid-column: 1 / -1;
+      }
+
+      #opiniao h3 {
+        font-size: 17px;
+        color: #722202;
+        margin-top: 18px;
+      }
+
+      #questoes h4 {
+        font-size: 17px;
+        color: #722202;
+        margin-top: 18px;
+      }
+
+      #aspeto h5 {
+        font-size: 17px;
+        color: #722202;
+        margin-top: 18px;
+      }
+
+      @media (max-width: 800px) {
+        main.aula {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+
+    <title>Introdução à Toxicologia Ambiental</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Introdução à Toxicologia Ambiental</h1>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="aula">
+      <section id="aprendi">
+        <h2>1. O que aprendi nesta aula?</h2>
+
+        <p>
+          Esta aula aborda a avaliação do risco ambiental, onde a ecotoxicologia estuda o destino e efeitos das substâncias tóxicas num ecossistema, sendo avaliada através de estudos de campo e ensaios laboratoriais, estes permitem definir o impacto do agente tóxico num organismo. De modo a avaliar o risco ambiental é necessário considerar a movimentação do químico e o seu destino final, bem como a via de exposição dos seres vivos.
+        </p>
+
+        <p>
+          A avaliação do risco é o processo de recolha, organização e tratamento da informação científica com o objetivo de avaliar a probabilidade de ocorrência de um efeito ecológico adverso consequente da exposição a agentes tóxicos.
+        </p>
+
+        <p>
+          Este é um processo que envolve 4 etapas:
+          <ul>
+            <li><b><i>Identificação do problema</i></b>, na qual se examina o volume de contaminante no ambiente, sendo a estrutura desta também avaliada;</li>
+            <li><b><i>Caracterização da exposição</i></b>, sendo nesta fase onde se caracteriza o contaminante, isto é, propriedades físico-químicas, ADME e toxicidade. Sendo aqui também definido Environmental Introduction Concentration (EIC aquático) relativo ao Total Maximum Daily Load (TMDL) para cada contaminante ambiental;</li>
+            <li><b><i>Caracterização dos efeitos ecológicos</i></b>, que são baseados no cálculo de valores de Predicted Environmental Concentrations (PEC) e Predicted Non-Effect Concentrations (PNEC), sendo estes valores calculados para os compostos originais e os seus metabolitos, com o objetivo de definir o contributo toxicológico de cada um destes para o ambiente;</li>
+            <li><b><i>Caracterização do risco</i></b>, sendo baseada no cálculo de \( RQ = \frac{PEC}{PNEC} \), onde RQ < 1, o composto apresenta um risco ambiental reduzido, mas se RQ > 1, há potencial preocupação ambiental.</li>
+          </ul>
+          Para controlar os químicos no ambiente, de modo a proteger tanto o ambiente como os seres vivos, criou-se o regulamento REACH (Registration, Evaluation, Authorization and restriction of CHemicals) onde é imposto responsabilidade à indústria na gestão dos riscos das substâncias químicas e onde se exige a substituição progressiva de substâncias perigosas por alternativas adequadas.
+          Neste regulamento são identificadas Substâncias de Muito Alta Preocupação, que apresentam propriedades de tal perigosidade que necessitam de atenção especial, podendo até ser necessária autorização explícita da Comissão Europeia para a sua utilização. Estas substâncias são registadas na Lista de Candidatos.
+        </p>
+
+        <p>
+          É também imposto às empresas a que os clientes e consumidores devem ser informados se estas substâncias estiverem presentes em artigos acima de 0,1% em peso (p/p); os importadores e produtores devem enviar notificações SCIP (Substâncias de Preocupação nos Produtos) à ECHA para artigos que contenham estas substâncias acima do limite de 0,1% e as fichas de dados de segurança e a documentação de conformidade devem ser atualizadas, conforme exigido pelo regulamento REACH.
+        </p>
+
+        <p>
+          Para disponibilizar informação credível e independente no domínio do ambiente existe a Agência Europeia do Ambiente (EEA), sendo responsável pelo apoio à comunidade e aos Estados membros da União Europeia na formulação de política económica que integre as questões ambientais e a sustentabilidade, bem como a coordenação da informação ambiental através da rede Eionet.
+        </p>
+
+        <p>
+          Em Portugal existe a Agência Portuguesa do Ambiente (APA), que tem como objetivo a criação de condições de maior eficácia na gestão das políticas de ambiente e
+          desenvolvimento sustentável.
+          Esta tem como missão propor, desenvolver e acompanhar a execução das políticas nas áreas do combate às alterações climáticas e emissão de poluentes atmosféricos; avaliação do impacto ambiental de resíduos e prevenção de riscos e assegurar a participação e a informação do público e das organizações não governamentais de ambiente. Tendo sido criada uma aplicação para centralizar os dados de qualidade do ar medidos em Portugal, a QualAR, podendo esta ser consultada pelo público.
+        </p>
+
+      </section>
+
+      <section id="opiniao">
+        <h3>2. Qual é a minha opinião sobre este assunto?</h3>
+
+        <p>
+          Esta aula reforça novamente o conceito da exposição ser de elevada importância para o risco de um contaminante, abordando a avaliação do risco que representa uma etapa essencial a ser realizada na avaliação do impacto ambiental de um contaminante ou composto químico.
+        </p>
+
+        <p>
+          Para se fazer a avaliação do risco, o uso do cálculo do quociente do risco é uma forma simples de comparação entre substâncias, contudo este valor encontrar-se abaixo de 1 não garante que não há risco, apenas que este é aceitável, sendo necessária uma mais aprofundada avaliação sobre o impacto dos metabolitos do composto em estudo bem como a persistência no ambiente tanto do composto original como dos seus metabolitos, mostrando que apesar de ser uma técnica simples, dentro de um tema tão complexo, tem de ser cuidadosamente e extensivamente avaliada.
+          Neste cálculo, são utilizadas espécies como peixes, algas e aves, por exemplo, para se avaliar o PNEC, mas fico com a dúvida de que apesar de se escolherem e refinarem as espécies utilizadas de modo a que sejam o mais representativas do ecossistema, se ao escolhermos apenas algumas, devido ao elevado custo de abranger mais espécies, não se estão a deixar de fora possíveis espécies ou interações entre espécies onde a toxicidade dos contaminantes tem um papel significativo. 
+          Sendo necessário desenvolver-se continuamente o estudo dos efeitos dos contaminantes num determinado ecossistema, de modo a que, sem que haja sobrecarga financeira, se possa avaliar da melhor forma os efeitos desse contaminante e os seus metabolitos ou produtos de transformações, nas espécies desse ecossistema, nas suas interações tanto no momento do estudo como a longo prazo caso se estejam a estudar contaminantes com elevada persistência ou misturas de contaminantes.
+        </p>
+
+        <p>
+          A meu ver, a legislação REACH foi um passo na direção certa para proteção ambiental, mantendo uma obrigatoriedade de a indústria recolher dados sobre os químicos e promovendo a substituição dos considerados perigosos por alternativas mais sustentáveis. Sendo esta monitorização feita através de uma lista dinâmica que permite o desenvolvimento do conhecimento sobre as substâncias utilizadas.
+        </p>
+      </section>
+
+      <section id="questoes">
+        <h4>3. Que questões ficaram em aberto?</h4>
+
+        <p>
+          É possível integrar a Avaliação de Risco Ambiental e a Avaliação de Risco Humano?
+        </p>
+
+      </section>
+
+      <section id="aspeto">
+        <h5>
+          5. Algum aspeto não abordado que considero interessante? Porquê?
+        </h5>
+        <p>
+          Para melhor compreensão da importância da avaliação do risco analisei o artigo <a href="https://pubmed.ncbi.nlm.nih.gov/27792954/" target="_blank" rel="noopener noreferrer">Occurrence of cocaine and benzoylecgonine in drinking and source water in the São Paulo State region, Brazil</a>
+          (Campestrini I, Jardim WF. Occurrence of cocaine and benzoylecgonine in drinking and source water in the São Paulo State region, Brazil. Sci Total Environ. 2017 Jan 15;576:374-380. doi: 10.1016/j.scitotenv.2016.10.089. Epub 2016 Oct 26. PMID: 27792954.)
+          
+        </p>
+        <p>
+          Este estudo avaliou a presença de cocaína (COC) e do seu principal metabolito [benzoilecgonina(BE)], no Brasil, que é um país que apresenta elevado consumo desta substância ilícita e os esgotos são fracamente tratados. Como o metabolito da cocaína é mais estável que o seu composto parental, este representa um bom biomarcador de contaminação.
+        </p>
+
+        <p>
+          Para fazer a avaliação, foram analisadas amostras de água de 16 rios bem como de água da rede de 5 municípios em diversas alturas do ano de modo a avaliar as variações sazonais de consumo destas substâncias, sendo que as maiores concentrações foram medidas durante o período de seca visto que o caudal dos rios diminui, concentrando as substâncias presentes na água.
+        </p>
+
+        <p>
+          Foi detetada BE em 94% das amostras de rios, enquanto COC foi encontrada em 85% das amostras, contudo em água potável ambos os compostos foram encontrados em % das amostras, o que indica que as Estações de Tratamento de Água Residuais (ETARs) não conseguem remover eficazmente estes compostos. O aumento da presença de BE nas amostras deve se ao facto do organismo metabolizar extensivamente a COC excretando-a sob a forma de BE, que é quimicamente mais estável na água
+        </p>
+
+        <p>
+          De modo a poder calcular-se o quociente de risco, e dada a ausência de dados empíricos de toxicidade crónica direta, a PNEC foi derivada via modelação ECOSAR, tendo se estimado PNECCOC = 2,28 * 10 <sup>-3</sup>mgL<sup>-1</sup> e PNECBE = 6,81mgL<sup>-1</sup>16. As espécies analisadas neste estudo foram, por exemplo, mexilhão-zebra (Dreissena polymorpha), onde se verificou que a exposição a níveis ambientais de COC e BE causou danos no DNA, stress oxidativo, genotoxicidade e inativação de compostos defensivos; na Enguia-europeia (Anguilla anguilla), onde a exposição a 20ngL<sup>-1</sup> de COC durante 30 dias causou disrupção endócrina e alterou as catecolaminas dopaminérgicas cerebrais e a atividade pituitária.
+          Com isto, verificou-se que Risco Ecológico \( HQ = \frac{MEC}{PNEC} \) para a COC era HQ < 0,117 e para a BE era HQ0,117, estes resultados como são HQ < 1 indicam ausência de risco agudo para os organismos aquáticos estudados.
+        </p>
+
+        <p>
+          Este artigo tem como incerteza o estudo das substâncias em separado podendo existir sinergia quando combinados como acontece com alguns compostos. Devendo ser esta uma das linhas de seguimento do estudo, bem como o estudo a longo prazo dos danos causados.
+        </p>
+      
+      </section>
+    </main>
+
+    <footer>
+      <img
+        class="imagem"
+        src="../img/logo2.png"
+        alt="Faculdade de Farmácia da Universidade de Lisboa"
+      />
+      <p><b>Raquel Barreira - nº 72059</b></p>
+    </footer>
+  </body>
 </html>

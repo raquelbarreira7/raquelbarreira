@@ -1,11 +1,237 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <style>
+      header {
+        display: flex;
+        font-size: small;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+        background-color: burlywood;
+        color: white;
+      }
+
+      header h1 {
+        margin: 0;
+        color: #050505;
+      }
+
+      header nav ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0px;
+        margin: 0;
+        list-style: none;
+        text-decoration: none;
+      }
+
+      header nav a {
+        display: inline-block;
+        background-color: #722202;
+        padding: 8px 20px;
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+        border-radius: 999px;
+        transition: background-color 0.2s;
+      }
+
+      header nav a:hover {
+        background-color: #f7b462;
+        color: #111;
+      }
+
+      body {
+        margin: 0;
+        background-color: rgb(247 247 189);
+        font-family: sans-serif;
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        min-height: 100vh;
+      }
+
+      main {
+        padding: 10px 20px;
+      }
+
+      footer {
+        display: flex;
+        min-height: 80px;
+        background-color: peru;
+        position: relative;
+        justify-content: center;
+        text-align: center;
+        padding: 0 0 0;
+        margin-top: auto;
+        color: #111;
+        height: 70px;
+        width: auto;
+      }
+      .imagem {
+        position: absolute;
+        left: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        height: 70px;
+        width: auto;
+      }
+
+      footer p {
+        margin: 30px 0;
+        color: #111;
+        font-size: 14px;
+      }
+
+      #aprendi h2 {
+        font-size: 17px;
+        color: #722202;
+        margin-top: 18px;
+      }
+
+      #aprendi {
+        grid-column: 1 / -1;
+      }
+
+      #opiniao h3 {
+        font-size: 17px;
+        color: #722202;
+        margin-top: 18px;
+      }
+
+      #questoes h4 {
+        font-size: 17px;
+        color: #722202;
+        margin-top: 18px;
+      }
+
+      #aspeto h5 {
+        font-size: 17px;
+        color: #722202;
+        margin-top: 18px;
+      }
+
+      @media (max-width: 800px) {
+        main.aula {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+
+    <title>Introdução à Toxicologia Ambiental</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Introdução à Toxicologia Ambiental</h1>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="aula">
+      <section id="aprendi">
+        <h2>1. O que aprendi nesta aula?</h2>
+
+        <p>
+          Com o objetivo de analisar amostras existem diversos métodos analíticos dividindo-se este entre a fase de pré-tratamento e tratamento da amostra. Estes devem ser selecionados tendo em conta as propriedades da amostra, por exemplo, caso seja volátil e termicamente estável utiliza-se Cromatografia Gasosa, mas se for polar, uma molécula grande e termicamente lábil preferencialmente utiliza-se Cromatografia Líquida.
+        </p>
+
+        <p>
+          Para preparar a amostra podem se utilizar métodos de extração em fase gasosa, extração por membrana e extração por adsorção/absorção.
+        </p>
+
+        <p>
+        Para amostras líquidas pode se utilizar, por exemplo:
+        <ul>
+            <li><b><u>Extração líquido-líquido</u></b>: onde se verifica a partição de compostos orgânicos entre a amostra aquosa e um solvente orgânico imiscível, verificando-se a transferência do analito alvo da fase aquosa para a fase orgânica, sendo esta uma técnica muito utilizada no tratamento de amostras ambientais;</li>
+            <li><b><u>Extração em fase sólida</u></b>separação de misturas complexas por afinidade dos solutos dissolvidos ou suspensos na amostra líquida (fase móvel), em relação à fase sólida (fase estacionária), caso se verifique a retenção de analitos na fase estacionária estes devem ser eluídos com um eluente adequado.</li>
+          </ul>
+          Para amostras sólidas pode ser utilizado, por exemplo:
+          <ul>
+            <li><b><u>Extração acelerada por solvente</u></b>: podendo realizar a extração em matrizes ácidas ou alcalinas, para uma grande variedade de peso de amostras, com um tempo relativamente reduzido (12 a 20 minutos) e com pouco gasto de solventes;</li>
+            <li><b><u>Método QuEChERS</u></b>:onde se verifica baixo consumo de solventes orgânicos, para analisar uma vasta gama de analitos, apresentando uma elevada sensibilidade e eficiência para a identificação de analitos.</li>
+          </ul>
+        </p>
+
+        <p>
+          Para a identificação de contaminantes ambientais podem ser utilizadas várias matrizes, como Ar, que é uma matriz dinâmica e heterogénea, que sofre influência das condições meteorológicas, onde os principais contaminantes são material particulado, NO, NO2, SO2 e compostos orgânicos voláteis; Águas superficiais, subterrâneas, marinhas e residuais, que são um sistema complexo, sendo os principais contaminantes, metais pesados, fármacos e pesticidas; Solo, que é uma matriz muito heterogénea que tem grande capacidade para retenção de contaminantes, como metais pesados, pesticidas e impostos de origem industrial; por fim, Sedimentos que representam reservatórios de contaminantes persistentes.
+        </p>
+
+        <p>
+          A Biota, onde os organismos podem ser utilizados como matriz indicadora, sendo exemplos os mexilhões, peixes e aves marinhas, estes organismos são responsáveis por bioconcentrar, bioacumular e biomagnificar os contaminantes presentes nos ambientes onde estes animais vivem.
+        </p>
+
+        <p>
+          A heterogeneidade das matrizes, a concentração variável de contaminantes e a possibilidade destes sofrerem transformação são tudo fatores que tornam a análise das matrizes difícil.
+        </p>
+
+        <p>
+          Para realizar a análise de matrizes ambientais é necessário definir:
+          <ul>
+            <li><b>Amostragem</b>: o que recolher, onde e quando, quantas amostras e como as transportar;</li>
+            <li><b>Conservação</b>: acondicionamento das amostras desde o local de recolha até ao laboratório;</li>
+            <li><b>Preparação</b>: as amostras recolhidas devem garantir representatividade, eliminar possíveis interferentes e preservar a integridade dos analitos;</li>
+            <li><b>Extração</b>;</li>
+            <li><b>Análise Instrumental</b>: devem ser seguidos critérios de escolha tendo em conta a amostra e os analitos;</li>
+            <li><b>Tratamento de dados</b>;</li>
+            <li><b>Avaliação Toxicológica</b>.</li>
+          </ul>
+        </p>
+      </section>
+
+      <section id="opiniao">
+        <h3>2. Qual é a minha opinião sobre este assunto?</h3>
+
+        <p>
+          Esta aula mostra o quão complexo é o estudo dos contaminantes ambientais, sendo necessário um elevado rigor na definição de que amostra usar, de modo a que se possa efetuar corretamente medições que sejam representativas de um contaminante no ambiente. Este processo vai também envolver a correta escolha de equipamentos a utilizar, de modo a que se obtenha o maior rigor na medição e se consiga avaliar o composto em estudo mesmo que este se encontre em quantidades vestigiais na amostra.
+        </p>
+
+        <p>
+          O método pré-analítico deve ser tão rigoroso quanto o analítico de modo a que se obtenham os melhores resultados possíveis, daí ser necessário que exista um elevado cuidado durante todo o processo de análise, para que se eliminem o máximo de viés possíveis, visto que, tal como mencionado uma amostragem deficiente pode pôr em causa os resultados obtidos.
+        </p>
+
+        <p>
+          Uma vez que, na maioria dos casos, as amostras analisadas se encontram em matrizes complexas a escolha do método de extração também deve ser corretamente escolhido, e com o objetivo de proteger o ambiente e não agravar o volume de químicos libertado para o ambiente, este também deve ser um passo a ter em atenção devendo-se optar por métodos que levem a um uso menor de solventes.
+        </p>
+
+        <p>
+          Por fim, acho que a mensagem mais importante desta aula acaba a ser a importância da necessidade de haver rigor durante todo o processo analítico para que se possam obter resultados significativos e representativos da presença de um contaminante no ambiente. Nesta linha de pensamento os métodos analíticos devem ser atualizados e inovadores, porque só se pode analisar o que é possível detetar e quantificar, daí a necessidade de se melhorar os equipamentos para os tornar mais sensíveis e específicos.
+        </p>
+      </section>
+
+      <section id="questoes">
+        <h4>3. Que questões ficaram em aberto?</h4>
+
+        <p>
+          Qual o risco ecotoxicológico que alguns fármacos que acarretam riscos em humanos como os fármacos antineoplásicos tem em concentrações vestigiais para organismos aquáticos?
+        </p>
+
+      </section>
+
+      <section id="aspeto">
+        <h5>
+          5. Algum aspeto não abordado que considero interessante? Porquê?
+        </h5>
+        <p>
+          
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <img
+        class="imagem"
+        src="../img/logo2.png"
+        alt="Faculdade de Farmácia da Universidade de Lisboa"
+      />
+      <p><b>Raquel Barreira - nº 72059</b></p>
+    </footer>
+  </body>
 </html>

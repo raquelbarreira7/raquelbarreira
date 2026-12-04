@@ -1,11 +1,257 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+
+    <style>
+      header {
+        display: flex;
+        font-size: small;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+        background-color: burlywood;
+        color: white;
+      }
+
+      header h1 {
+        margin: 0;
+        color: #050505;
+      }
+
+      header nav ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0px;
+        margin: 0;
+        list-style: none;
+        text-decoration: none;
+      }
+
+      header nav a {
+        display: inline-block;
+        background-color: #722202;
+        padding: 8px 20px;
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+        border-radius: 999px;
+        transition: background-color 0.2s;
+      }
+
+      header nav a:hover {
+        background-color: #f7b462;
+        color: #111;
+      }
+
+      body {
+        margin: 0;
+        background-color: rgb(247 247 189);
+        font-family: sans-serif;
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        min-height: 100vh;
+      }
+
+      main {
+        padding: 10px 20px;
+      }
+
+      footer {
+        display: flex;
+        min-height: 80px;
+        background-color: peru;
+        position: relative;
+        justify-content: center;
+        text-align: center;
+        padding: 0 0 0;
+        margin-top: auto;
+        color: #111;
+        height: 70px;
+        width: auto;
+      }
+      .imagem {
+        position: absolute;
+        left: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        height: 70px;
+        width: auto;
+      }
+
+      footer p {
+        margin: 30px 0;
+        color: #111;
+        font-size: 14px;
+      }
+
+      #aprendi h2 {
+        font-size: 17px;
+        color: #722202;
+        margin-top: 18px;
+      }
+
+      #aprendi {
+        grid-column: 1 / -1;
+      }
+
+      #opiniao h3 {
+        font-size: 17px;
+        color: #722202;
+        margin-top: 18px;
+      }
+
+      #questoes h4 {
+        font-size: 17px;
+        color: #722202;
+        margin-top: 18px;
+      }
+
+      #aspeto h5 {
+        font-size: 17px;
+        color: #722202;
+        margin-top: 18px;
+      }
+
+      @media (max-width: 800px) {
+        main.aula {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+
+    <title>Introdução à Toxicologia Ambiental</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Introdução à Toxicologia Ambiental</h1>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="aula">
+      <section id="aprendi">
+        <h2>1. O que aprendi nesta aula?</h2>
+
+        <p>
+          No decorrer desta aula foram abordados contaminantes ambientais e o paradigma farmacêutico relativamente a este tema. 
+          Os fármacos podem ser considerados: xenobióticos, que são componentes estranhos ao ser vivo; metabolitos que são xenobióticos ou componentes que sofreram processo de metabolismo; ou produtos de transformação, que são xenobióticos ou componentes que sofreram um processo de transformação.
+          Independentemente do processo biológico ao qual o fármaco for sujeito no organismo, aquando da sua excreção, entra em circulação nos esgotos urbanos, podendo chegar até aos ecossistemas aquáticos devido à incapacidade da correta remoção dos metabolitos, produtos de transformação ou do fármaco excretado inalterado.
+          Como exemplo, temos o diclofenac e a carbamazepina que são inalterados nas Estações de Tratamento de Águas Residuais (ETARs), contudo por vezes as interações com os compostos utilizados nas ETARs podem levar à criação de compostos mais tóxicos do que os compostos parentais, sendo um exemplo desta situação, a junção do paracetamol, oriundo de efluentes tanto hospitalares como urbanas, com hipoclorito de sódio que leva à formação de um composto mais tóxico denominado N-acetil-p-benzoquinona imina (NAPQI).
+
+        </p>
+
+        <p>
+          Existem diversos determinantes de saúde que englobam as mais diversas variáveis, como características biológicas e genéticas, condições socioeconómicas e estilos de vida. Enquanto os determinantes ambientais, agrupam poluição, vetores, alterações tanto na qualidade de ar como nos ecossistemas.
+        </p>
+
+        <p>
+         De modo reduzir o impacto no ambiente deve ter-se em atenção à pegada de carbono, que pode ser reduzida através da construção de painéis solares, reforço de isolamento das casas e uso de lâmpadas LED. Deve também promover-se a redução da pegada hídrica, que se divide em 3 domínios:
+         <ul>
+          <li><b>pegada azul</b>, que representa a água natural, isto é a quantidade de água que retiramos para a produção de algo,</li>
+          <li><b>pegada verde</b>,que se traduz na água utilizada na agricultura,</li>
+          <li><b>pegada cinza</b>,que é a quantidade de água natural que é necessária para a diluição da quantidade de poluentes libertados,</li>
+         </ul>
+         Assim, para reduzir a pegada hídrica por norma são implementadas medidas como a introdução de torneiras com temporizador e a redução da água virtual, que se traduz na água associada à produção de um produto, é também promovida a redução dos poluentes introduzidos como por exemplo fragrâncias de lavagem de roupa.
+        </p>
+
+        <p>
+          Os contaminantes de interesse emergente, são contaminantes que se encontram no meio ambiente há algum tempo, mas onde o interesse é emergente e relativamente recente apesar de o contaminante não o ser. Esta emergência pode ser derivada de novos dados ou informações que levam à introdução de novas perspectivas a problemas relativos aos contaminantes.
+        </p>
+
+        <p>
+          O efluente do hospital vai junto com os efluentes urbanos, sendo a grande preocupação dos hospitais a nível microbiológico e não químico, logo quando os efluentes são expulsos para o esgoto vão com contaminantes químicos.
+          Sendo um exemplo possível, os utentes que realizam quimioterapia e o fazem no hospital mantendo-se em internamento, irão excretar quimiofármacos após a sua metabolização, integrando o esgoto urbano através de dejeções e urina, o mesmo acontecia se estivessem a realizar tratamento no hospital e retornassem a casa.
+
+        </p>
+
+        <p>
+          Esta incapacidade de remoção de químicos pode levar à ação por parte destes em organismos não alvo devido à semelhança de algumas enzimas e alvos moleculares partilhados entre os seres humanos e alguns animais.
+          Como exemplo, o etinilestradiol, composto integrante da  pílula contraceptiva que é derivado de efluentes domésticos, irá atuar como disruptor endócrino onde os efeitos são sentidos na descendência e não no indivíduo da sua geração. Este composto atua nos animais aquáticos pela semelhança com hormonas endógenas.
+
+        </p>
+
+        <p>
+          A avaliação do risco ambiental é o processo obrigatório para a aprovação de novos medicamentos para uso humano na Europa, onde se faz uma estimativa de exposição, isto é o cálculo preditivo na dosagem prescrita e taxa de excreção, e uma avaliação de ecotoxicidade, onde se avalia o destino das substâncias excretadas e a sua toxicidade aguda e crónica nesses ambientes.
+        </p>
+
+        <p>
+          Para se decidir utiliza-se \( RQ = \frac{PEC}{PNEC} \), onde PEC representa a concentração prevista de chegada ao ambientes aquáticos, e PNEC representa a concentração máxima prevista de ausência de efeitos biológicos. Caso RQ < 1, o composto apresenta um risco ambiental reduzido, mas se RQ > 1, há potencial preocupação ambiental, devendo ser realizados estudos alargados.
+        </p>
+        <p>
+          Com o objetivo de harmonizar a recolha de dados de monitorização de todos os Estados-Membro, foi criada uma lista dinâmica de poluentes emergentes no domínio da água, esta vem descrita na Diretiva 2013/39/UE. Esta lista é revista de 2 em 2 anos, sendo que a duração máxima de monitorização contínua de uma substância não pode exceder 4 anos consecutivos. As vagas de monitorização foram inicialmente de antibióticos, seguida por desregulação endócrina e mais recentemente de substâncias neuroativas.
+        </p>
+
+
+        <p>
+          Por fim, numa tentativa de solucionar os problemas ecológicos hídricos, devem ser implementadas medidas na investigação e produção de medicamentos, sendo o objetivo a formulação de fármacos que apresentem rápida biodegradação ambiental após utilização. Em paridade deve ser promovida a adoção de tecnologias como ozonização e filtração por carvão ativado nas ETARs.
+        </p>
+      </section>
+
+      <section id="opiniao">
+        <h3>2. Qual é a minha opinião sobre este assunto?</h3>
+
+        <p>
+          Esta aula mostra que a inovação dos fármacos não pode seguir somente a linha de melhoria terapêutica e de promoção de melhor resolução/controlo de determinadas doenças mas que o deve fazer em paridade com a busca por compostos que afetem de forma mínima o ambiente e o ecossistema no geral.
+        </p>
+
+        <p>
+          O que mais me marcou foi o "paradoxo do design". Os fármacos são desenhados para ter atividade biológica em concentrações muito baixas e para resistir à degradação, e é precisamente isso que os torna problemáticos fora do organismo. Como os recetores são conservados evolutivamente, o mecanismo de ação não desaparece quando a molécula chega ao rio. Os casos de estudo tornam isto concreto: o diclofenac e o declínio dos abutres, o etinilestradiol e a feminização de peixes, a fluoxetina e a perda do comportamento de fuga. Foi também impressionante perceber que os tratamentos de água podem agravar o problema, como no caso do paracetamol com o hipoclorito, que origina produtos mais tóxicos do que a molécula original.
+
+        </p>
+
+        <p>
+          Penso que o ponto mais frágil do sistema atual é a avaliação do risco ambiental (ERA). Apesar de obrigatória na UE, assenta em poucas espécies modelo e em ensaios focados em letalidade, crescimento e reprodução, e considera pouco as misturas, a exposição crónica e os efeitos subletais. Um quociente de risco inferior a 1 não garante que não haja efeitos comportamentais ou populacionais. Pela mesma razão, a Lista de Vigilância é um instrumento útil mas insuficiente: a aula sublinhou que sair da lista nunca significa que a substância é inofensiva, e isso parece-me essencial para evitar falsas seguranças.
+        </p>
+
+        <p>
+          Enquanto farmacêuticos, temos o dever de informar os utentes sobre a correta forma de descartar medicamentos, bem como sobre o destino e importância do correto descarte destes. Devemos também combater o uso excessivo de fármacos, verificando a adesão à terapêutica por parte dos utentes e se os medicamentos são apropriados para o utente em questão, e em caso de troca de medicação deve se optar ou aconselhar a alternativa com menor impacto ambiental, se a eficácia entre as opções for a mesma.
+        </p>
+      </section>
+
+      <section id="questoes">
+        <h4>3. Que questões ficaram em aberto?</h4>
+
+        <p>
+          No futuro, deverá o elevado impacto ecotoxicológico de um medicamento constituir motivo legal para recusar a sua entrada no mercado, mesmo que superasse o seu potencial benefício clínico?
+        </p>
+        
+      </section>
+
+      <section id="aspeto">
+        <h5>
+          5. Algum aspeto não abordado que considero interessante? Porquê?
+        </h5>
+        <p>
+          Algo que não foi aprofundado foi o aumento das resistências aos
+          antibióticos também terem origem por erro humano sendo que podem
+          intensificar a pressão evolutiva. Por vezes, podem ser causadas por
+          profissionais de saúde, com a excessiva prescrição destes fármacos e
+          incorreto descarte de material orgânico derivado de doentes, mas
+          também podem ser causadas pelo utente com a má adesão à
+          antibioterapia, que leva a que não conclua o tratamento e apenas
+          cumpra o regime terapêutico enquanto houver presença de sintomas e que
+          posteriormente possa incorretamente fazer uso do antibiótico que ficou
+          na sua posse e os tome indevidamente aquando apresente sintomas que
+          podem não ter origem bacteriana.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <img
+        class="imagem"
+        src="../img/logo2.png"
+        alt="Faculdade de Farmácia da Universidade de Lisboa"
+      />
+      <p><b>Raquel Barreira - nº 72059</b></p>
+    </footer>
+  </body>
 </html>

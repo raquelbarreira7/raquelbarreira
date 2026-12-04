@@ -1,11 +1,201 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <style>
+      header {
+        display: flex;
+        font-size: small;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+        background-color: burlywood;
+        color: white;
+      }
+
+      header h1 {
+        margin: 0;
+        color: #050505;
+      }
+
+      header nav ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0px;
+        margin: 0;
+        list-style: none;
+        text-decoration: none;
+      }
+
+      header nav a {
+        display: inline-block;
+        background-color: #722202;
+        padding: 8px 20px;
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+        border-radius: 999px;
+        transition: background-color 0.2s;
+      }
+
+      header nav a:hover {
+        background-color: #f7b462;
+        color: #111;
+      }
+
+      body {
+        margin: 0;
+        background-color: rgb(247 247 189);
+        font-family: sans-serif;
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        min-height: 100vh;
+      }
+
+      main {
+        padding: 10px 20px;
+      }
+
+      footer {
+        display: flex;
+        min-height: 80px;
+        background-color: peru;
+        position: relative;
+        justify-content: center;
+        text-align: center;
+        padding: 0 0 0;
+        margin-top: auto;
+        color: #111;
+        height: 70px;
+        width: auto;
+      }
+      .imagem {
+        position: absolute;
+        left: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        height: 70px;
+        width: auto;
+      }
+
+      footer p {
+        margin: 30px 0;
+        color: #111;
+        font-size: 14px;
+      }
+
+      #aprendi h2 {
+        font-size: 17px;
+        color: #722202;
+        margin-top: 18px;
+      }
+
+      #aprendi {
+        grid-column: 1 / -1;
+      }
+
+      #opiniao h3 {
+        font-size: 17px;
+        color: #722202;
+        margin-top: 18px;
+      }
+
+      #questoes h4 {
+        font-size: 17px;
+        color: #722202;
+        margin-top: 18px;
+      }
+
+      #aspeto h5 {
+        font-size: 17px;
+        color: #722202;
+        margin-top: 18px;
+      }
+
+      @media (max-width: 800px) {
+        main.aula {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+
+    <title>Introdução à Toxicologia Ambiental</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Introdução à Toxicologia Ambiental</h1>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="aula">
+      <section id="aprendi">
+        <h2>1. O que aprendi nesta aula?</h2>
+
+        <p>
+          A poluição plástica derivada da maioria das atividades que o ser humano realiza irá, então, ser libertada para o ambiente, esta então, ao longo do tempo, será degradada resultando na libertação de partículas de variados tamanhos, o que resulta num aumento progressivo da presença de macro, micro e nanoplásticos no ambiente, sendo até ao momento desconhecida a quantidade de nanoplásticos tanto no ambiente como nas águas de consumo como alimentos, não existindo, de momento, metodologias standard para a identificação destes contaminantes, nem materiais certificados para este efeito.
+        </p>
+
+        <p>
+          Macroplásticos apresentam um tamanho >5 mm, que afetam a alimentação, motilidade e respiração nos organismos, microplásticos apresentam um tamanho de < 5mm a >100 nm causando efeitos a nível tecidular bem como causando danos no epitélio, já os nanoplásticos têm um tamanho < 100 nm causando danos a nível celular e molecular nos organismos, como stress oxidativo e inflamação.
+        </p>
+
+        <p>
+          Quanto a vias de exposição destes contaminantes temos a via oral, dermal e respiratória, sendo que quanto menor o tamanho a partícula plástica maior a sua biodisponibilidade, visto que se dá o aumento da área de superfície relativa aumentando o número de potenciais sítios de interações.
+        </p>
+
+      </section>
+
+      <section id="opiniao">
+        <h3>2. Qual é a minha opinião sobre este assunto?</h3>
+
+        <p>
+          Os nano e microplásticos são um contaminante emergente que necessita de mais e melhor monitorização, de modo a que possa ter o seu risco avaliado tanto para a saúde humana como para a saúde dos organismos dos ambientes aquáticos. 
+        </p>
+
+        <p>
+          O tamanho destas partículas torna-as capazes de atingir células e criar inflamação, que não é mensurável uma vez que há falta de sensibilidade e métodos bem definidos que possam corretamente definir o que estes compostos efetivamente fazem no organismo. Como não há gold-standard para a análise de micro e nano-plásticos a concentração real da variedade destes compostos e o possível dano no organismo também é desconhecido.
+        </p>
+
+        <p>
+          Neste momento, dado o desconhecimento que ainda rodeia este tema, acho que a prioridade deve ser manter a redução do uso de plástico, como já se tem vindo a fazer, de modo a reduzir as emissões para o ambiente, deve se investir em equipamentos inovadores e sensíveis para que consigam quantificar a quantidade destes(remover??) estes compostos nos organismos, tanto humanos como animais, e criar metodologias que permitam uma real análise da possível extensão de danos causada por estes poluentes.
+        </p>
+      </section>
+
+      <section id="questoes">
+        <h4>3. Que questões ficaram em aberto?</h4>
+
+        <p>
+         Quais os avanços na inovação de metodologia que permita quantificar nanoplásticos no ambiente, nos alimentos e na água de consumo?
+        </p>
+
+      </section>
+
+      <section id="aspeto">
+        <h5>
+          5. Algum aspeto não abordado que considero interessante? Porquê?
+        </h5>
+        <p>
+          O professor pediu-nos para analisarmos dois artigos e compararmos os dois de modo a melhor entendermos o tema.
+          O primeiro intitulado <a href="https://doi.org/10.1038/s41591-024-03453-1" target="_blank" rel="noopener noreferrer"><b><u>Bioaccumulation of microplastics in decedent human brains</u></b></a>, tem como pontos principais:
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <img
+        class="imagem"
+        src="../img/logo2.png"
+        alt="Faculdade de Farmácia da Universidade de Lisboa"
+      />
+      <p><b>Raquel Barreira - nº 72059</b></p>
+    </footer>
+  </body>
 </html>
