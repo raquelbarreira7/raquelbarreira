@@ -144,4 +144,16 @@ footer {
     .cartoes {
         grid-template-columns: 1fr;
     }
+
+     footer {
+          flex-direction: column;
+          padding: 10px 20px;
+          gap: 8px;
+        }
+
+        .imagem {
+          position: static;
+          transform: none;
+          height: 55px;
+        }
 }
