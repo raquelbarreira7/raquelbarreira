@@ -3,8 +3,29 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
 
     <style>
+
+      table:hover {
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+      }
+
+      table {
+      border-collapse:collapse;
+      border-width: 2px;
+      border-style:double;
+      border-color: #050505;
+      }
+
+      th, td {
+        border-collapse:collapse;
+        padding: 10px;
+        border: #050505;
+        border-width: 2px;
+        border-style: double;
+
+      }
       header {
         display: flex;
         font-size: small;
@@ -154,80 +175,151 @@
       <section id="aprendi">
         <h2>1. O que aprendi nesta aula?</h2>
 
+        <table>
+          <tr>
+            <th>Amostra</th>
+            <th>Hg (ppm)</th>
+            <th>Nº refeições de peixe/semana</th>
+            <th>Tipo de peixe consumido</th>
+          </tr>
+
+          <tr>
+            <td>Cabelo 1</td>
+            <td>0.722</td>
+            <td>2/3</td>
+            <td>Salmão, atum enlatado, bacalhau, dourada , robalo</td>
+          </tr>
+
+          <tr>
+            <td>Cabelo 2</td>
+            <td>1.24</td>
+            <td>4</td>
+            <td>Salmão, choco, tamboril, garoupa, atum enlatado, bacalhau, peixe-espada preto, camarão, cação</td>
+          </tr>
+
+           <tr>
+            <td>Cabelo 3</td>
+            <td>2,848 </td>
+            <td>4/5</td>
+            <td>Sardinha, atum enlatado, salmão, choco, polvo, bacalhau, peixe-espada preto</td>
+          </tr>
+
+           <tr>
+            <td>Cabelo 4</td>
+            <td>0,916</td>
+            <td>3/4</td>
+            <td>SSardinha, atum, salmão, choco, bacalhau, camarão, dourada, perca</td>
+          </tr>
+
+          <tr>
+            <td>Cabelo 5</td>
+            <td>1,04</td>
+            <td>3/4</td>
+            <td>Atum enlatado, cantaril, peixe-espada branco, camarão, dourada</td>
+          </tr>
+        </table>
+
+        <p></p>
+
+          <table>
+          <tr>
+            <th>Amostra</th>
+            <th>Hg no Cabelo (ppm)</th>
+            <th>Est. Sangue (µg/L) </th>
+            <th>Ingestão Diária Est. (µg/kg peso corporal/dia)</th>
+            <th>Ingestão Semanal Est. (µg/kg peso coporal/semana)</th>
+            <th>% PTWI WHO (1,6µg/kg/sem ana)</th>
+            <th>% RfD US EPA (0,1µg/kg/dia) </th>
+          </tr>
+
+          <tr>
+            <td>Cabelo 1</td>
+            <td>0.722</td>
+            <td>3,61</td>
+            <td>0,0722</td>
+            <td>0,505</td>
+            <td>31,6%</td>
+            <td>72,2% </td>
+          </tr>
+
+          <tr>
+            <td>Cabelo 2</td>
+            <td>1.240</td>
+            <td>6,20</td>
+            <td>0,1240</td>
+            <td>0,868</td>
+            <td>54,2%</td>
+            <td>124%</td>
+          </tr>
+
+           <tr>
+            <td>Cabelo 3</td>
+            <td>2.848</td>
+            <td>14,24</td>
+            <td>0,2848</td>
+            <td>1,994</td>
+            <td>124,6%</td>
+            <td>284,8%</td>
+          </tr>
+
+          <tr>
+            <td>Cabelo 4</td>
+            <td>0.916</td>
+            <td>4,58</td>
+            <td>0,0916</td>
+            <td>0,641</td>
+            <td>40,1%</td>
+            <td>91,6%</td>
+          </tr>
+
+          <tr>
+            <td>Cabelo 5</td>
+            <td>1.040</td>
+            <td>5,20</td>
+            <td>0,1040</td>
+            <td>0,728</td>
+            <td>45,5%</td>
+            <td>104,0%</td>
+          </tr>
+        </table>
         
         <p>
-          Com o passar dos anos verificou-se o aumento da esperança média de
-          vida a nível global e o investimento em saúde, sendo previsto que
-          ambas estas variáveis continuem a aumentar. Algo que também sofreu
-          drásticos aumentos foi a produção de poluentes químicos, tornando os
-          efeitos destes na saúde mais evidentes.
+          \[
+          \text{Hg}_{\text{sangue}} = \frac{\text{Hg}_{\text{cabelo}}}{0{,}2} = \text{Hg}_{\text{cabelo}} \times 5
+          \]
+          <p>conversão cabelo → sangue, Hg no sangue em µg/L e Hg no cabelo em µg/g. </p>
         </p>
 
         <p>
-          Assim, surge a Toxicologia Ambiental, definida como o estudo dos
-          efeitos adversos de xenobióticos ambientais na saúde humana,
-          focando-se na interação entre exposição ambiental e efeito na saúde.
-          Esta área faz a avaliação retrospetiva do perigo considerando os
-          contaminantes que já se encontram no ambiente. Por outro lado, a
-          Ecotoxicologia define-se como o estudo dos efeitos adversos dos
-          químicos nos ecossistemas e nos seus constituintes, sendo feita a
-          avaliação prospetiva para prever os efeitos de contaminantes.
+          \[
+          \text{Ingestão diária} = \frac{\text{Hg}_{\text{cabelo}}}{10} = \text{Hg}_{\text{cabelo}} \times 0{,}1
+          \]
+          <p>conversão cabelo → ingestão diária estimada, Ingestão diária em µg/kg de peso corporal por dia e Hg no cabelo em µg/g.</p>
         </p>
 
         <p>
-          Atualmente, tenta-se abordar uma perspetiva que considere o conceito
-          One Health (“Uma só saúde”), que em suma define que há uma relação
-          recíproca entre a saúde humana e a dos ecossistemas, logo a forma como
-          as nossas ações influenciam a saúde de todos. Como exemplo temos a
-          desflorestação (uma ação humana no ecossistema) que pode levar a
-          zoonoses, pela destruição de habitat dos animais que leva a uma maior
-          proximidade entre humanos e animais, que com a globalização se podem
-          espalhar, e pode levar também a uma erosão excessiva dos solos que
-          pode levar a intoxicações humanas ou nos animais por metais pesados
-          que se encontrem naquela região aquando das chuvas por lixiviação dos
-          solos.
+        \[
+        \text{Ingestão semanal} = \text{Ingestão diária} \times 7 = \text{Hg}_{\text{cabelo}} \times 0{,}7
+        \]
+        <p>ingestão semanal estimada, Ingestão semanal em µg/kg de peso corporal por semana.</p>
         </p>
 
         <p>
-          Os comportamentos humanos também podem introduzir contaminantes
-          metálicos, como o mercúrio, no ambiente, devido à atividade mineira de
-          ouro, indústria que leva à exposição ambiental de mercúrio. A produção
-          de gado em massa, outra atividade humana com grande impacto no
-          ambiente, leva a excesso de gases de efeito estufa, o que agrava a
-          poluição do ar, piorando a saúde de quem habita nesses países. Estes
-          gases também estão associados a alterações climáticas, que afetam o
-          ecossistema e a saúde humana, tanto diretamente como pela exposição a
-          agentes, como por exemplo, o descongelamento da permafrost.
+          <p>percentagem da PTWI</p>
+          \[
+          \%\,\text{PTWI} = \frac{\text{Ingestão semanal}}{1{,}6} \times 100
+          \]
+
+          <p>percentagem da RfD</p>
+          <p>
+            \[
+            \%\,\text{RfD} = \frac{\text{Ingestão diária}}{0{,}1} \times 100
+            \]
+          </p>
+
         </p>
 
-        <p>
-          Quando se abordam contaminantes ambientais deve ser considerada a
-          bioconcentração, avaliada através do fator de bioconcentração (BCF); a
-          bioamplificação, definida como a acumulação de um contaminante ao
-          longo da cadeia trófica; e a bioacumulação, que representa a
-          acumulação de um contaminante ao longo da vida de um ser vivo e por
-          sua vez reflete o balanço entre a exposição a um contaminante e a
-          ADME.
-        </p>
-
-        <p>
-          A toxicidade pode ser específica de cada espécie, o que dificulta a
-          previsão de efeitos que um fármaco terá no ambiente, uma vez que algo
-          pode ser tóxico numa espécie e não apresentar efeitos noutra. Esta
-          pode apresentar-se como aguda, de curta duração e associada a
-          acidentes, ou crónica, exposição de longa duração, estando dependente
-          de dose, via de exposição, frequência e duração para que o risco para
-          a saúde possa ser avaliado. Pode ocorrer um contaminante apresentar
-          uma toxicidade aguda elevada, mas isso não significa, necessariamente,
-          ter toxicidade crónica elevada.
-        </p>
-
-        <p>
-          Para finalizar, foi abordado o conceito de exposoma, definido como a
-          soma de todas as exposições ambientais a que um indivíduo está
-          sujeito, bem como a sua influência em determinadas doenças como cancro
-          e Alzheimer, por estar associado à maneira como o genoma é expresso.
-        </p>
+        
       </section>
 
       <section id="opiniao">
